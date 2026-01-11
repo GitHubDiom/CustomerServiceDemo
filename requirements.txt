@@ -1,0 +1,33 @@
+# 电商智能客服 Agent - 依赖项列表
+# Python 3.10+ required
+
+# AI 框架
+langchain==0.1.20
+langchain-community==0.0.38
+langchain-anthropic==0.1.11
+
+# LLM API
+anthropic>=0.40.0
+
+# Web 框架
+streamlit==1.33.0
+
+# 数据处理
+pandas==2.1.4
+numpy==1.26.4
+
+# 数据可视化
+plotly==5.20.0
+
+# Mock 数据生成
+faker==24.4.0
+
+# 环境变量管理
+python-dotenv==1.0.1
+
+# 日志
+colorlog==6.8.2
+
+# 可选：向量数据库（Phase 3.5 需要）
+# chromadb==0.4.24
+# voyageai==0.2.0
